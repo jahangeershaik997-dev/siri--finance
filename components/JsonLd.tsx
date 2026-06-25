@@ -11,7 +11,7 @@ export default function JsonLd() {
           'India\'s smart loan aggregation platform. Compare personal loans, home loans, and business loans from 150+ lenders.',
         areaServed: 'IN',
         currenciesAccepted: 'INR',
-        telephone: '+919985899552',
+        telephone: '+917095899552',
         email: 'jahangeershaik997@gmail.com',
         address: {
           '@type': 'PostalAddress',

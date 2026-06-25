@@ -1,7 +1,7 @@
 'use client'
 import { useState, FormEvent } from 'react'
 
-const WHATSAPP_NUMBER = '919059314625'
+const WHATSAPP_NUMBER = '917095899552'
 const WEB3FORMS_KEY = 'e5230a0d-5e3c-4326-8bb7-ede934da8a28'
 
 declare global {
@@ -148,7 +148,7 @@ export default function LeadForm({ prefilledAmount = '', prefilledBank = '' }: L
           <svg className="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
           </svg>
-          Submission failed. Please try again or WhatsApp us directly at 90593 14625.
+          Submission failed. Please try again or WhatsApp us directly at +91 70958 99552.
         </div>
       )}
 

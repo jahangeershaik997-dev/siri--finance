@@ -1,7 +1,7 @@
 'use client'
 
 const WA_LINK =
-  'https://wa.me/919059314625?text=' +
+  'https://wa.me/917095899552?text=' +
   encodeURIComponent('Hi, I need a loan. Please help me find the best offer.')
 
 export default function WhatsAppButton() {
