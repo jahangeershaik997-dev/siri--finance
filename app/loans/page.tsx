@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://www.sirifintech.com/loans' },
   openGraph: {
-    title: 'Compare Personal Loan Offers — Siri Finance',
+    title: 'Compare Personal Loan Offers — Siri Fintech services',
     description: 'Compare 150+ loan offers from top banks & NBFCs. Free service. No CIBIL impact.',
     url: 'https://www.sirifintech.com/loans',
   },

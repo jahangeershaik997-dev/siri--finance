@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: 'https://www.sirifintech.com/emi-calculator' },
   openGraph: {
-    title: 'Free EMI Calculator — Siri Finance',
+    title: 'Free EMI Calculator — Siri Fintech services',
     description: 'Calculate personal loan EMI instantly. Free tool. Adjust amount, rate & tenure.',
     url: 'https://www.sirifintech.com/emi-calculator',
   },

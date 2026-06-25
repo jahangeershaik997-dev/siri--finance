@@ -5,7 +5,7 @@ export default function JsonLd() {
       {
         '@type': 'FinancialService',
         '@id': 'https://www.sirifintech.com/#organization',
-        name: 'Siri Finance',
+        name: 'Siri Fintech services',
         url: 'https://www.sirifintech.com',
         description:
           'India\'s smart loan aggregation platform. Compare personal loans, home loans, and business loans from 150+ lenders.',
@@ -28,7 +28,7 @@ export default function JsonLd() {
         '@type': 'WebSite',
         '@id': 'https://www.sirifintech.com/#website',
         url: 'https://www.sirifintech.com',
-        name: 'Siri Finance',
+        name: 'Siri Fintech services',
         description: 'Smart Loans. Faster Decisions.',
         potentialAction: {
           '@type': 'SearchAction',
@@ -60,7 +60,7 @@ export default function JsonLd() {
             name: 'What is the lowest interest rate on personal loans in India?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Personal loans start from 9.75% p.a. Home loans from 7.15% p.a. through Siri Finance. Rates depend on your credit score, salary, and employer profile.',
+              text: 'Personal loans start from 9.75% p.a. Home loans from 7.15% p.a. through Siri Fintech services. Rates depend on your credit score, salary, and employer profile.',
             },
           },
           {

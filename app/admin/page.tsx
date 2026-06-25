@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Admin Dashboard — Siri Finance',
+  title: 'Admin Dashboard — Siri Fintech services',
 }
 
 const mockLeads = [
