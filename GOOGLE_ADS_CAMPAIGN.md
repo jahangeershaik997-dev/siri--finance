@@ -161,7 +161,6 @@
 
 ### Call Extension
 - Phone: +91 70958 99552 (Muthyala Mallesh)
-- Phone: +91 90593 14625 (Jahangeer)
 
 ### Structured Snippets
 - Header: Loan Types

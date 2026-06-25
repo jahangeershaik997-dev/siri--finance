@@ -109,7 +109,7 @@ export default function Footer() {
 
         {/* Advisors */}
         <div className="border-t border-navy-light pt-8 mb-8">
-          <p className="text-white font-semibold text-sm mb-4">Contact Our Loan Advisors</p>
+          <p className="text-white font-semibold text-sm mb-4">Contact Our Loan Advisor</p>
           <div className="flex flex-wrap gap-4">
             <a
               href="tel:+917095899552"
@@ -121,18 +121,6 @@ export default function Footer() {
               <div>
                 <p className="text-white text-sm font-semibold">M. Mallesh</p>
                 <p className="text-xs" style={{ color: '#1c7fe8' }}>Senior Advisor · +91 70958 99552</p>
-              </div>
-            </a>
-            <a
-              href="tel:+917095899552"
-              className="flex items-center gap-3 bg-navy-light hover:bg-navy transition-colors rounded-xl px-4 py-3"
-            >
-              <div className="w-8 h-8 rounded-full flex items-center justify-center text-white font-bold text-xs flex-shrink-0" style={{ backgroundColor: '#e05526' }}>
-                JH
-              </div>
-              <div>
-                <p className="text-white text-sm font-semibold">Jahangeer</p>
-                <p className="text-xs" style={{ color: '#e05526' }}>Loan Advisor · +91 70958 99552</p>
               </div>
             </a>
           </div>
