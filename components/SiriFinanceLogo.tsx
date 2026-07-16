@@ -23,7 +23,7 @@ export default function SiriFinanceLogo({
         viewBox="0 0 260 104"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        aria-label="Siri Financial Services"
+        aria-label="Siri Fintech Services"
       >
         <defs>
           <linearGradient id="sfsGrad" x1="0%" y1="0%" x2="100%" y2="60%">
@@ -83,7 +83,7 @@ export default function SiriFinanceLogo({
           className="text-xs font-extrabold uppercase tracking-wider block leading-tight"
           style={{ color: subtitleColor, marginTop: '1px' }}
         >
-          Siri Financial Services
+          Siri Fintech Services
         </span>
       )}
     </div>

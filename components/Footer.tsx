@@ -128,7 +128,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="border-t border-navy-light pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
-          <p className="text-gray-500">© 2026 Siri Financial Services. All rights reserved.</p>
+          <p className="text-gray-500">© 2026 Siri Fintech Services. All rights reserved.</p>
           <p className="text-gray-500">Ameerpet, Hyderabad · One Stop Solution for All Financial Needs</p>
         </div>
       </div>
