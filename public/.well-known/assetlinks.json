@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.sirifintech.app",
+      "sha256_cert_fingerprints": [
+        "A3:23:2C:F0:80:DE:53:41:50:EF:6D:EB:2E:DE:92:E5:6E:82:50:D5:9C:E4:E8:A1:D8:80:92:43:D7:71:F0:C1"
+      ]
+    }
+  }
+]
