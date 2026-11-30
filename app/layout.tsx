@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Inter } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/Navbar'
@@ -6,10 +6,17 @@ import Footer from '@/components/Footer'
 import WhatsAppButton from '@/components/WhatsAppButton'
 import JsonLd from '@/components/JsonLd'
 import GoogleAnalytics from '@/components/GoogleAnalytics'
+import ServiceWorkerRegister from '@/components/ServiceWorkerRegister'
 
 const inter = Inter({ subsets: ['latin'] })
 
 const BASE_URL = 'https://www.sirifintech.com'
+
+export const viewport: Viewport = {
+  themeColor: '#0F2B46',
+  width: 'device-width',
+  initialScale: 1,
+}
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -35,6 +42,19 @@ export const metadata: Metadata = {
     'property loan Hyderabad',
     'gramakantam property loan',
   ],
+  applicationName: 'Siri Fintech Services',
+  appleWebApp: {
+    capable: true,
+    title: 'Siri Fintech',
+    statusBarStyle: 'default',
+  },
+  icons: {
+    icon: [
+      { url: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+    ],
+    apple: [{ url: '/icons/apple-touch-icon.png', sizes: '180x180' }],
+  },
   authors: [{ name: 'Siri Fintech Services' }],
   creator: 'Siri Fintech Services',
   publisher: 'Siri Fintech Services',
@@ -88,6 +108,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className={inter.className}>
         <GoogleAnalytics />
+        <ServiceWorkerRegister />
         <Navbar />
         <main className="min-h-screen">{children}</main>
         <Footer />
